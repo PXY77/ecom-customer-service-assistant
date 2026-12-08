@@ -1,0 +1,21 @@
+### model
+model_name_or_path: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/models/Qwen2.5-7B-Instruct
+adapter_name_or_path: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/outputs/qwen25-7b-lora-ecom-v3
+template: qwen
+trust_remote_code: true
+
+### predict
+stage: sft
+do_predict: true
+predict_with_generate: true
+dataset_dir: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/LLaMA-Factory/data
+eval_dataset: ecom_test
+cutoff_len: 2048
+per_device_eval_batch_size: 8
+max_new_tokens: 128
+temperature: 0.1
+top_p: 0.8
+
+### output
+output_dir: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/outputs/predict_ecom_v3
+bf16: true

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+merged-fp16/
+*.safetensors
+*.gguf
+.env

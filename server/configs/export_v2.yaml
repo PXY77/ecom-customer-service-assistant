@@ -1,0 +1,11 @@
+### model
+model_name_or_path: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/models/Qwen2.5-7B-Instruct
+adapter_name_or_path: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/outputs/qwen25-7b-lora-ecom-v2
+template: qwen
+finetuning_type: lora
+
+### export
+export_dir: /HOME/airecruitas_qding/airecruitas_qding_3/HDD_POOL/home/pengxinyu/outputs/qwen25-7b-merged-v2
+export_size: 4
+export_device: cpu
+export_legacy_format: false
